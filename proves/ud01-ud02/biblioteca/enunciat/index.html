@@ -1,0 +1,1201 @@
+
+<!doctype html>
+<html lang="ca" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Material del mòdul de Desenvolupament d'Aplicacions Web en Entorn Client — DAM, IES Jaume II 'El Just'">
+      
+      
+      
+      
+        <link rel="prev" href="../../../../unitats/ud03/ud03/">
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../../../assets/images/favicon.png">
+      <meta name="generator" content="zensical-0.0.59">
+    
+    
+      
+        <title>Prova pràctica avaluable UD 1-2 - DWEC 26-27 — Desenvolupament d'Aplicacions Web en Entorn Client</title>
+      
+    
+    
+      
+        
+      
+      <link rel="stylesheet" href="../../../../assets/stylesheets/modern/main.5da3a30f.min.css">
+      
+        
+          
+        
+        <link rel="stylesheet" href="../../../../assets/stylesheets/modern/palette.812a03bb.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inter:300,300i,400,400i,500,500i,700,700i%7CFira+Code:400,400i,700,700i&amp;display=fallback">
+        <style>:root{--md-text-font:"Inter";--md-code-font:"Fira Code"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("../../../..",location),__md_scope.pathname.endsWith("/")||(__md_scope=new URL(__md_scope.pathname+"/",location)),__md_hash=e=>[...e].reduce(((e,t)=>(e<<5)-e+t.charCodeAt(0)),0),__md_get=(e,t=localStorage,_=__md_scope)=>JSON.parse(t.getItem(_.pathname+"."+e)),__md_set=(e,t,_=localStorage,a=__md_scope)=>{try{_.setItem(a.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer" aria-label="Navegació"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#prova-practica-ud-1-i-ud-2" class="md-skip">
+          Salta el contingut
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Capçalera">
+    <a href="../../../.." title="DWEC 26-27 — Desenvolupament d&#x27;Aplicacions Web en Entorn Client" class="md-header__button md-logo" aria-label="DWEC 26-27 — Desenvolupament d'Aplicacions Web en Entorn Client" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-code-2" viewBox="0 0 24 24"><path d="m18 16 4-4-4-4M6 8l-4 4 4 4M14.5 4l-5 16"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer" aria-label="Navegació">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-menu" viewBox="0 0 24 24"><path d="M4 5h16M4 12h16M4 19h16"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            DWEC 26-27 — Desenvolupament d'Aplicacions Web en Entorn Client
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Prova pràctica avaluable UD 1-2
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Canviar a mode fosc"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Canviar a mode fosc" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Canviar a mode clar"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Canviar a mode clar" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-moon" viewBox="0 0 24 24"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search" aria-label="Cerca">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-search" viewBox="0 0 24 24"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog" aria-label="Cerca">
+  <button type="button" class="md-search__button">
+    Cerca
+  </button>
+</div>
+      
+    
+    <div class="md-header__source">
+      
+    </div>
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navegació" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../../.." title="DWEC 26-27 — Desenvolupament d&#x27;Aplicacions Web en Entorn Client" class="md-nav__button md-logo" aria-label="DWEC 26-27 — Desenvolupament d'Aplicacions Web en Entorn Client" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-code-2" viewBox="0 0 24 24"><path d="m18 16 4-4-4-4M6 8l-4 4 4 4M14.5 4l-5 16"/></svg>
+
+    </a>
+    DWEC 26-27 — Desenvolupament d'Aplicacions Web en Entorn Client
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../.." class="md-nav__link">
+        
+  
+  
+    <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-code-2" viewBox="0 0 24 24"><path d="m18 16 4-4-4-4M6 8l-4 4 4 4M14.5 4l-5 16"/></svg>
+  
+  <span class="md-ellipsis">
+    
+  
+  Inici
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Informació
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+  Informació
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../info/guia_alumne_DWEC/" class="md-nav__link">
+        
+  
+  
+    <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-book-open" viewBox="0 0 24 24"><path d="M12 5v16M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"/></svg>
+  
+  <span class="md-ellipsis">
+    
+  
+  Guia de l'alumne
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../info/objectius/" class="md-nav__link">
+        
+  
+  
+    <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+  
+  <span class="md-ellipsis">
+    
+  
+  Objectius i resultats
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../info/criteris/" class="md-nav__link">
+        
+  
+  
+    <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-check-square" viewBox="0 0 24 24"><path d="M21 10.656V19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h12.344"/><path d="m9 11 3 3L22 4"/></svg>
+  
+  <span class="md-ellipsis">
+    
+  
+  Criteris d'avaluació
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Unitats
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+  Unitats
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../unitats/ud01/ud01/" class="md-nav__link">
+        
+  
+  
+    <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20M2 12h20"/></svg>
+  
+  <span class="md-ellipsis">
+    
+  
+  UD 1
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../unitats/ud02/ud02/" class="md-nav__link">
+        
+  
+  
+    <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-braces" viewBox="0 0 24 24"><path d="M8 3H7a2 2 0 0 0-2 2v5a2 2 0 0 1-2 2 2 2 0 0 1 2 2v5c0 1.1.9 2 2 2h1M16 21h1a2 2 0 0 0 2-2v-5c0-1.1.9-2 2-2a2 2 0 0 1-2-2V5a2 2 0 0 0-2-2h-1"/></svg>
+  
+  <span class="md-ellipsis">
+    
+  
+  UD 2
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../unitats/ud03/ud03/" class="md-nav__link">
+        
+  
+  
+    <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-mouse-pointer-click" viewBox="0 0 24 24"><path d="M14 4.1 12 6M5.1 8l-2.9-.8M6 12l-1.9 2M7.2 2.2 8 5.1M9.037 9.69a.498.498 0 0 1 .653-.653l11 4.5a.5.5 0 0 1-.074.949l-4.349 1.041a1 1 0 0 0-.74.739l-1.04 4.35a.5.5 0 0 1-.95.074z"/></svg>
+  
+  <span class="md-ellipsis">
+    
+  
+  UD 3
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Proves
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+  Proves
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+    <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-book-open" viewBox="0 0 24 24"><path d="M12 5v16M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"/></svg>
+  
+  <span class="md-ellipsis">
+    
+  
+  Prova pràctica avaluable UD 1-2
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="././" class="md-nav__link md-nav__link--active">
+        
+  
+  
+    <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-book-open" viewBox="0 0 24 24"><path d="M12 5v16M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"/></svg>
+  
+  <span class="md-ellipsis">
+    
+  
+  Prova pràctica avaluable UD 1-2
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+
+<nav class="md-nav md-nav--secondary" aria-label="Taula de continguts">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Taula de continguts
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#context" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Context
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#part-1-depura-3-punts" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Part 1 · Depura (3 punts)
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#part-2-corregeix-2-punts" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Part 2 · Corregeix (2 punts)
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#part-3-proves-unitaries-3-punts" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Part 3 · Proves unitàries (3 punts)
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#part-4-amplia-la-funcionalitat-2-punts" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Part 4 · Amplia la funcionalitat (2 punts)
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#part-5-lliurament-i-avaluacio" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Part 5 · Lliurament i avaluació
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  
+                    
+                    
+                    
+                      
+                    
+                    
+                      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+                      <div class="md-sidebar-button__wrapper">
+                        <label class="md-sidebar-button" for="__toc"></label>
+                      </div>
+                    
+                  
+                  <div class="md-sidebar__inner">
+                    
+
+
+<nav class="md-nav md-nav--secondary" aria-label="Taula de continguts">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Taula de continguts
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#context" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Context
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#part-1-depura-3-punts" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Part 1 · Depura (3 punts)
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#part-2-corregeix-2-punts" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Part 2 · Corregeix (2 punts)
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#part-3-proves-unitaries-3-punts" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Part 3 · Proves unitàries (3 punts)
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#part-4-amplia-la-funcionalitat-2-punts" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Part 4 · Amplia la funcionalitat (2 punts)
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#part-5-lliurament-i-avaluacio" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Part 5 · Lliurament i avaluació
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+<h1 id="prova-practica-ud-1-i-ud-2">Prova pràctica · UD 1 i UD 2<a class="headerlink" href="#prova-practica-ud-1-i-ud-2" title="Permanent link">&para;</a></h1>
+<blockquote>
+<p><strong>Mòdul:</strong> DWEC · <strong>Curs:</strong> 2026-27 · <strong>Durada:</strong> 1 h 30 min · <strong>Puntuació:</strong> 10 punts</p>
+<p><strong>Nom i cognoms:</strong> <strong><em>_</em></strong><strong><em>_</em></strong><strong><em>_</em></strong><strong><em>_</em></strong><strong><em>_</em></strong><strong><em> · <strong>Grup:</strong> </em></strong>_____</p>
+</blockquote>
+<h2 id="context">Context<a class="headerlink" href="#context" title="Permanent link">&para;</a></h2>
+<p>La <strong>Biblioteca El Just</strong> necessita un mòdul en <strong>Node.js</strong> per gestionar llibres,
+socis i préstecs. Tens un projecte que funciona parcialment i que conté errors
+intencionats de sintaxi, d'execució, de lògica i de validació: has de depurar-los,
+corregir-los, provar-los i ampliar la funcionalitat.</p>
+<p>El sistema ha de permetre:</p>
+<ul>
+<li>carregar i desar llibres i socis en fitxers JSON;</li>
+<li>cercar llibres per títol o autor, de forma <strong>parcial i insensible a majúscules</strong>;</li>
+<li>prestar i retornar llibres;</li>
+<li>calcular la mitjana de l'any de publicació;</li>
+<li>consultar els llibres disponibles, els llibres d'un autor, els més antics i un
+  informe general.</li>
+</ul>
+<p><a href="../enunciat.zip">Baixa el projecte inicial.</a></p>
+<div class="admonition warning">
+<p class="admonition-title">Condicions</p>
+<ul>
+<li>No modifiques els fitxers originals de <code>dades/</code>; usa còpies o fitxers temporals.</li>
+<li>Cal aportar evidències del depurador (breakpoints i valors inspeccionats).</li>
+<li>Els identificadors (<code>id</code>) són números. No els convertisques en text.</li>
+</ul>
+</div>
+<hr />
+<h2 id="part-1-depura-3-punts">Part 1 · Depura (3 punts)<a class="headerlink" href="#part-1-depura-3-punts" title="Permanent link">&para;</a></h2>
+<p>Amb el depurador completa la taula amb <strong>una línia per error</strong>.
+Fes servir els casos de <code>debug.js</code> i, per a la persistència, <code>npm run debug:desar</code>.</p>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Funció/Mètode</th>
+<th>Esperat</th>
+<th>Observat</th>
+<th>Causa</th>
+<th>Correcció</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><code>Soci.nomComplet()</code> / arrencada</td>
+<td><code>"Martínez, Laia"</code> i el programa arranca sense <code>SyntaxError</code>.</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>2</td>
+<td><code>Llibre.prestar()</code> / <code>retornar()</code></td>
+<td><code>prestar()</code> retorna <code>true</code>/<code>false</code> i no deixa <code>disponibles</code> negatiu. <code>retornar()</code> retorna <code>true</code>/<code>false</code> i no deixa <code>prestats</code> negatiu.</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3</td>
+<td><code>LlibreElectronic</code></td>
+<td>El constructor crea l'objecte, crida <code>super(...)</code> i hereta <code>Llibre</code>. <code>toString()</code> mostra també format i mida.</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4</td>
+<td><code>Biblioteca.buscarLlibre()</code></td>
+<td>Retorna un <strong>array</strong>. <code>"Quixot"</code>, <code>"quixot"</code>, <code>"quix"</code> i <code>"Cervantes"</code> troben <em>El Quixot</em>. <code>"inexistent"</code> i <code>""</code> retornen <code>[]</code>.</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>5</td>
+<td><code>Biblioteca.prestar()</code> / <code>retornar()</code></td>
+<td>Valida soci/llibre, duplicats, límit de <strong>3 préstecs actius</strong> i exemplars disponibles. Si falla, <strong>no modifica res</strong>. <code>retornar()</code> falla si el soci no té el llibre.</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>6</td>
+<td><code>Biblioteca.carregar()</code> / <code>desar()</code></td>
+<td>Si falta el fitxer o el JSON és invàlid, retorna <code>[]</code>. <code>desar()</code> escriu JSON vàlid i <code>carregar()</code> el torna a llegir conservant <code>prestats</code>, socis i llibres electrònics.</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>7</td>
+<td><code>Biblioteca.mitjanaAnys()</code></td>
+<td>Amb les dades inicials retorna <code>1769</code>. Amb la col·lecció buida retorna <code>0</code>. Arredoneix a 2 decimals.</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<div class="admonition tip">
+<p class="admonition-title">Evidències</p>
+<p>Pots adjuntar captures del depurador o copiar els valors observats. Indica el
+número de línia on has posat el breakpoint.</p>
+</div>
+<hr />
+<h2 id="part-2-corregeix-2-punts">Part 2 · Corregeix (2 punts)<a class="headerlink" href="#part-2-corregeix-2-punts" title="Permanent link">&para;</a></h2>
+<p>Corregeix els fitxers de <code>src/</code> respectant aquests contractes:</p>
+<table>
+<thead>
+<tr>
+<th>Fitxer</th>
+<th>Contracte</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>soci.js</code></td>
+<td><code>id</code>, <code>nom</code>, <code>cognoms</code>, <code>prestecs = []</code>. <code>nomComplet()</code> retorna <code>"Cognoms, Nom"</code>. <code>tePrestec(llibreId)</code> retorna <code>true</code> si el llibre ja està prestat a aquest soci.</td>
+</tr>
+<tr>
+<td><code>llibre.js</code></td>
+<td><code>disponibles = exemplars - prestats</code>. <code>prestar()</code> retorna <code>true</code> i incrementa <code>prestats</code> només si <code>disponibles &gt; 0</code>; si no, retorna <code>false</code> sense modificar res. <code>retornar()</code> retorna <code>true</code> i decrementa <code>prestats</code> només si <code>prestats &gt; 0</code>; si no, retorna <code>false</code> sense modificar res. <code>toString()</code> ha de ser llegible i incloure títol, autor, any i disponibilitat.</td>
+</tr>
+<tr>
+<td><code>llibreElectronic.js</code></td>
+<td><code>extends Llibre</code>. Crida <code>super(id, titol, autor, any, 1)</code> <strong>abans</strong> d'accedir a <code>this</code>. Desa <code>midaMB</code> i <code>format</code>. <code>toString()</code> ha d'incloure la informació heretada i afegir format i mida.</td>
+</tr>
+<tr>
+<td><code>biblioteca.js</code></td>
+<td><code>carregarLlibres()</code> i <code>carregarSocis()</code> amb <code>try/catch</code>: retornen col·leccions o <code>[]</code> si falta el fitxer, el JSON és invàlid o no és un array. Reconstrueixen <code>Llibre</code>/<code>LlibreElectronic</code> i <code>Soci</code>, i restauren <code>prestats</code> (per defecte <code>0</code>). <code>desar()</code> escriu <strong>JSON vàlid</strong> als dos fitxers. <code>buscarLlibre(text)</code> retorna un <strong>array</strong> amb els llibres el títol o l'autor dels quals conté el text, de forma parcial i insensible a majúscules; retorna <code>[]</code> si <code>text</code> no és un string o és buit. <code>prestar(sociId, llibreId)</code> valida existència, duplicat, límit de 3 préstecs actius i disponibilitat; <strong>no modifica res si falla</strong>. <code>retornar(sociId, llibreId)</code> valida existència i que el préstec siga del soci; <strong>no modifica res si falla</strong>. <code>mitjanaAnys()</code> calcula la mitjana aritmètica de <code>any</code> de tots els llibres, arredonida a 2 decimals, i retorna <code>0</code> si no n'hi ha cap.</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="part-3-proves-unitaries-3-punts">Part 3 · Proves unitàries (3 punts)<a class="headerlink" href="#part-3-proves-unitaries-3-punts" title="Permanent link">&para;</a></h2>
+<p>Escriu les proves a <code>tests/</code> amb <code>node:test</code> i <code>node:assert/strict</code>. Pots mirar
+l'exemple de <code>tests/llibre.test.js</code> i el helper <code>tests/helpers.js</code>.</p>
+<table>
+<thead>
+<tr>
+<th>Àrea</th>
+<th>Casos mínims</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Llibre</code></td>
+<td>Disponibles inicials; <code>prestar()</code> correcte; <code>retornar()</code> correcte; no prestar sense exemplars; no retornar sense préstecs.</td>
+</tr>
+<tr>
+<td><code>LlibreElectronic</code></td>
+<td>Herència (<code>instanceof Llibre</code>), propietats <code>midaMB</code>/<code>format</code> i <code>toString()</code>.</td>
+</tr>
+<tr>
+<td><code>Soci</code></td>
+<td><code>nomComplet()</code> retorna <code>"Cognoms, Nom"</code> i <code>tePrestec()</code> funciona.</td>
+</tr>
+<tr>
+<td><code>buscarLlibre</code></td>
+<td>Títol exacte, minúscules, parcial, autor, sense resultats i text buit.</td>
+</tr>
+<tr>
+<td><code>prestar</code></td>
+<td>Correcte; duplicat; límit de 3; sense exemplars; soci/llibre inexistent. En tots els errors, comprova que <code>prestats</code>, <code>disponibles</code> i <code>soci.prestecs</code> <strong>no canvien</strong>.</td>
+</tr>
+<tr>
+<td><code>retornar</code></td>
+<td>Correcte; error si el soci no té el llibre i sense mutacions.</td>
+</tr>
+<tr>
+<td><code>mitjanaAnys</code></td>
+<td>Col·lecció buida, diversos llibres i arrodoniment a 2 decimals.</td>
+</tr>
+<tr>
+<td>Persistència</td>
+<td><code>desar()</code> + <code>carregar()</code>; fitxer inexistent; JSON invàlid; conservació de <code>prestats</code>, socis i llibres electrònics.</td>
+</tr>
+<tr>
+<td>Extensions</td>
+<td>Una prova per a cada mètode de la Part 4.</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="part-4-amplia-la-funcionalitat-2-punts">Part 4 · Amplia la funcionalitat (2 punts)<a class="headerlink" href="#part-4-amplia-la-funcionalitat-2-punts" title="Permanent link">&para;</a></h2>
+<p>Implementa aquests mètodes a <code>Biblioteca</code> i <strong>escriu una prova unitària per a
+cadascun</strong> (cas normal, cas límit i comprovació que no es modifica <code>this.llibres</code>).</p>
+<ol>
+<li>
+<p><strong><code>llibresDisponibles()</code></strong> (0,5) — Retorna un <strong>array nou</strong> amb els llibres que
+   tenen <code>disponibles &gt; 0</code>, ordenats per títol ascendent. No modifica <code>this.llibres</code>.</p>
+</li>
+<li>
+<p><strong><code>llibresDunAutor(autor)</code></strong> (0,5) — Retorna un <strong>array nou</strong> amb els llibres
+   l'autor dels quals conté <code>autor</code>, de forma <strong>parcial i insensible a majúscules</strong>.
+   Si <code>autor</code> no és un string, és buit o no hi ha coincidències, retorna <code>[]</code>.
+   No modifica <code>this.llibres</code>.</p>
+</li>
+<li>
+<p><strong><code>llibresMesAntics(limit = 3)</code></strong> (0,5) — Retorna un <strong>array nou</strong> amb els
+   <code>limit</code> llibres més antics, ordenats per <code>any</code> ascendent. Si <code>limit</code> no és un
+   enter positiu, retorna <code>[]</code>. Si hi ha menys llibres que <code>limit</code>, els retorna
+   tots. No modifica <code>this.llibres</code>.</p>
+</li>
+<li>
+<p><strong><code>informeBiblioteca()</code></strong> (0,5) — Retorna exactament aquest objecte:
+   <div class="language-js highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="p">{</span>
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="w">  </span><span class="nx">totalLlibres</span><span class="o">:</span><span class="w"> </span><span class="mf">2</span><span class="p">,</span>
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="w">  </span><span class="nx">totalSocis</span><span class="o">:</span><span class="w"> </span><span class="mf">2</span><span class="p">,</span>
+</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="w">  </span><span class="nx">disponibles</span><span class="o">:</span><span class="w"> </span><span class="mf">1</span><span class="p">,</span>
+</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a><span class="w">  </span><span class="nx">prestecsActius</span><span class="o">:</span><span class="w"> </span><span class="mf">1</span>
+</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a><span class="p">}</span>
+</span></code></pre></div></p>
+</li>
+<li><code>totalLlibres</code>: nombre de llibres.</li>
+<li><code>totalSocis</code>: nombre de socis.</li>
+<li><code>disponibles</code>: nombre de llibres amb <strong>almenys un exemplar disponible</strong>.</li>
+<li><code>prestecsActius</code>: suma de <code>prestecs.length</code> de tots els socis.</li>
+</ol>
+<hr />
+<h2 id="part-5-lliurament-i-avaluacio">Part 5 · Lliurament i avaluació<a class="headerlink" href="#part-5-lliurament-i-avaluacio" title="Permanent link">&para;</a></h2>
+<p>Lliura el projecte corregit, les proves i un <code>informe.md</code> amb:</p>
+<ul>
+<li>la taula de la Part 1 completada;</li>
+<li>una breu explicació de cada correcció;</li>
+<li>les decisions d'ampliació de la Part 4;</li>
+<li>les evidències de depuració.</li>
+</ul>
+<p><code>npm test</code> ha de passar sense errors.</p>
+<table>
+<thead>
+<tr>
+<th>Part</th>
+<th>Punts</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1 · Depuració</td>
+<td>3,0</td>
+</tr>
+<tr>
+<td>2 · Correcció</td>
+<td>2,0</td>
+</tr>
+<tr>
+<td>3 · Proves</td>
+<td>3,0</td>
+</tr>
+<tr>
+<td>4 · Ampliació</td>
+<td>2,0</td>
+</tr>
+<tr>
+<td><strong>Total</strong></td>
+<td><strong>10,0</strong></td>
+</tr>
+</tbody>
+</table>
+
+
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-circle-arrow-up" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m16 12-4-4-4 4M12 16V8"/></svg>
+  Torna a l'inici
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Peu de pàgina" >
+        
+          
+          <a href="../../../../unitats/ud03/ud03/" class="md-footer__link md-footer__link--prev" aria-label="Anterior: UD 3">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-arrow-left" viewBox="0 0 24 24"><path d="m12 19-7-7 7-7M19 12H5"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Anterior
+              </span>
+              <div class="md-ellipsis">
+                UD 3
+              </div>
+            </div>
+          </a>
+        
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://zensical.org/" target="_blank" rel="noopener">
+      Zensical
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate":null,"base":"../../../..","features":["content.code.annotate","content.code.copy","navigation.footer","navigation.sections","navigation.top","search.highlight"],"search":"../../../../assets/javascripts/workers/search.7d14d953.min.js","tags":null,"translations":{"clipboard.copied":"Copiat al porta-retalls","clipboard.copy":"Còpia al porta-retalls","search.result.more.one":"1 més en aquesta pàgina","search.result.more.other":"# més en aquesta pàgina","search.result.none":"Cap document coincideix","search.result.one":"1 document coincident","search.result.other":"# documents coincidents","search.result.placeholder":"Escriu per a començar a cercar","search.result.term.missing":"Desaparegut","select.version":"Selecciona la versió"},"version":null}</script>
+    
+    
+      <script src="../../../../assets/javascripts/bundle.6970bfe9.min.js"></script>
+      
+    
+  </body>
+</html>
