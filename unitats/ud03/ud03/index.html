@@ -14,7 +14,7 @@
         <link rel="prev" href="../../ud02/ud02/">
       
       
-        <link rel="next" href="../../../proves/ud01-ud02/biblioteca/enunciat/">
+        <link rel="next" href="../ud03_projecte/">
       
       
         
@@ -963,17 +963,6 @@
   
 </li>
       
-        <li class="md-nav__item">
-  <a href="#8-tasca" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        8. Tasca
-      </span>
-    </span>
-  </a>
-  
-</li>
-      
     </ul>
   
 </nav>
@@ -1020,7 +1009,7 @@
   <span class="md-ellipsis">
     
   
-  Proves
+  Miniprojectes
 
     
   </span>
@@ -1032,6 +1021,92 @@
         
         <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
           <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+  Miniprojectes
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ud03_projecte/" class="md-nav__link">
+        
+  
+  
+    <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20M2 12h20"/></svg>
+  
+  <span class="md-ellipsis">
+    
+  
+  Miniprojecte UD 3 - Notes institut
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Proves
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -1518,17 +1593,6 @@
         
       </ul>
     </nav>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#8-tasca" class="md-nav__link">
-    <span class="md-ellipsis">
-      <span class="md-typeset">
-        8. Tasca
-      </span>
-    </span>
-  </a>
   
 </li>
       
@@ -2021,83 +2085,6 @@
 </span><span id="__span-25-10"><a id="__codelineno-25-10" name="__codelineno-25-10" href="#__codelineno-25-10"></a><span class="w">    </span><span class="p">);</span>
 </span><span id="__span-25-11"><a id="__codelineno-25-11" name="__codelineno-25-11" href="#__codelineno-25-11"></a><span class="p">}</span>
 </span></code></pre></div>
-<h2 id="8-tasca">8. Tasca<a class="headerlink" href="#8-tasca" title="Permanent link">&para;</a></h2>
-<div class="admonition note">
-<p class="admonition-title">Pràctica 3.1 — To-do list interactiva</p>
-<p>Crea una aplicació de llista de tasques (to-do list) amb:</p>
-<p><strong>Funcionalitats:</strong></p>
-<ol>
-<li>Afegir tasques amb un input i un botó</li>
-<li>Marcar tasques com a completades (cliquant sobre elles)</li>
-<li>Eliminar tasques (amb un botó X)</li>
-<li>Filtrar: totes / pendents / completades</li>
-<li>Comptador de tasques pendents</li>
-<li>Botó "Netejar completades"</li>
-</ol>
-<p><strong>Requisits tècnics:</strong></p>
-<ul>
-<li>Cada tasca és un objecte <code>{ id, text, completed }</code></li>
-<li>Emmagatzema les tasques a <code>localStorage</code></li>
-<li>Utilitza delegació d'esdeveniments per als clicks a les tasques</li>
-<li>Ús de <code>createElement</code> per afegir elements (no innerHTML)</li>
-</ul>
-</div>
-<div class="admonition note">
-<p class="admonition-title">Pràctica 3.2 — Formulari de registre amb validació</p>
-<p>Crea un formulari de registre amb:</p>
-<p><strong>Camps:</strong></p>
-<ol>
-<li>Nom (mínim 3 caràcters)</li>
-<li>Email (format vàlid)</li>
-<li>Password (mínim 8 caràcters, 1 majúscula, 1 minúscula, 1 número)</li>
-<li>Confirmar password (ha de coincidir)</li>
-<li>Edat (entre 16 i 100)</li>
-</ol>
-<p><strong>Requisits:</strong></p>
-<ul>
-<li>Validació en temps real (missatges d'error sota cada camp)</li>
-<li>Missatge d'error en vermell, èxit en verd</li>
-<li>Botó desactivat fins que tot sigui vàlid</li>
-<li>En enviar, desar les dades a <code>localStorage</code> i mostrar missatge d'èxit</li>
-<li>Utilitza almenys 3 expressions regulars diferents</li>
-</ul>
-</div>
-<div class="admonition note">
-<p class="admonition-title">Pràctica 3.3 — Galeria d'imatges interactiva</p>
-<p>Crea una galeria d'imatges amb:</p>
-<ol>
-<li>Graella d'imatges (pots usar picsum.photos)</li>
-<li>En clicar una imatge, s'obre en un modal</li>
-<li>El modal té fons fosc i tancar amb clic fora o tecla Escape</li>
-<li>Botons següent/anterior dins del modal</li>
-<li>Contador "Imatge X de Y"</li>
-</ol>
-<p><strong>Requisits:</strong></p>
-<ul>
-<li>Utilitza <code>createElement</code> per construir el modal</li>
-<li>Gestiona <code>keydown</code> per al tancament amb Escape</li>
-<li>Anima l'obertura amb CSS transitions</li>
-<li>Emmagatzema l'última imatge vista a <code>sessionStorage</code></li>
-</ul>
-</div>
-<div class="admonition note">
-<p class="admonition-title">Pràctica 3.4 — App del temps simulada</p>
-<p>Crea una aplicació del temps que mostri dades simulades:</p>
-<ol>
-<li>Llista de 5 ciutats amb temperatura, humitat i condició</li>
-<li>Selecció de ciutat amb botons o select</li>
-<li>Actualització del panell de dades</li>
-<li>Canvi d'imatge segons la condició (sol, núvol, pluja)</li>
-<li>Gràfica simple de temperatures (amb divs i CSS)</li>
-</ol>
-<p><strong>Requisits:</strong></p>
-<ul>
-<li>Dades en un array d'objectes</li>
-<li>Renderització dinàmica amb DOM</li>
-<li><code>localStorage</code> per recordar l'última ciutat seleccionada</li>
-<li>Bucle <code>for...of</code> per generar els elements</li>
-</ul>
-</div>
 
 
 
@@ -2155,13 +2142,13 @@
         
         
           
-          <a href="../../../proves/ud01-ud02/biblioteca/enunciat/" class="md-footer__link md-footer__link--next" aria-label="Següent: Prova pràctica avaluable UD 1-2">
+          <a href="../ud03_projecte/" class="md-footer__link md-footer__link--next" aria-label="Següent: Miniprojecte UD 3 - Notes institut">
             <div class="md-footer__title">
               <span class="md-footer__direction">
                 Següent
               </span>
               <div class="md-ellipsis">
-                Prova pràctica avaluable UD 1-2
+                Miniprojecte UD 3 - Notes institut
               </div>
             </div>
             <div class="md-footer__button md-icon">
